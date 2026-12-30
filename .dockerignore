@@ -12,3 +12,16 @@ coverage
 .env.*
 !.env.example
 .DS_Store
+# 빌드(nest build)에 쓰지 않는 것들 — 빌드 컨텍스트 전송량 축소
+refs
+tools
+scripts
+db-init
+migrations
+.github
+api-test.http
+before-scale.json
+requirements-*.txt
+docker-compose*.yml
+Dockerfile
+.dockerignore
